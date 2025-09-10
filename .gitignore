@@ -1,0 +1,21 @@
+# Virtual environments
+.venv/
+.env/
+venv/
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE files
+.vscode/
+.idea/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Data files
+*.csv
+*.h5
+*.npy
