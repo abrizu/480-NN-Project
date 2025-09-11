@@ -2,11 +2,13 @@ import sounddevice as recaud
 from scipy.io.wavfile import write
 import os
 
+""" audio recording function """
+
 def record(filename, duration, fs=16000):
 
     i = 1
     while True:
-        filepath = f"./recordings/{filename}-{i}.wav"
+        filepath = f"../../frontend/recordings/{filename}-{i}.wav"
         i += 1  # Increment if file exists
         if not os.path.exists(filepath):
             break
@@ -19,4 +21,4 @@ def record(filename, duration, fs=16000):
     write(filepath, fs, audio)
     print(f"Recording saved as {filename}")
 
-record("test", 8)
+record("mod", 8)
